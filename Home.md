@@ -1,4 +1,4 @@
-# This is JSP script to check all your instance in One page
+# This is JSP script to check all your instances
 connection speed, sessions , datafiles size and add your information about it
 
 # check the readme file 
