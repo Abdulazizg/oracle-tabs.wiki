@@ -3,3 +3,5 @@ connection speed, sessions , datafiles size and add your information about it
 
 # check the readme file 
 # then setting file
+
+![oracle page](https://raw.githubusercontent.com/Abdulazizg/oracle-tabs/master/pic/db-minitor.png)
